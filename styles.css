@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1b1f24;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: #4a5568;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d9e1ec;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+form {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid #c5cfdb;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  width: fit-content;
+  padding: 0.65rem 1rem;
+  background: #1067d8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0d57b7;
+}
+
+.result {
+  margin-top: 0.9rem;
+  border-top: 1px solid #e5e9f0;
+  padding-top: 0.9rem;
+}
+
+.error {
+  color: #b00020;
+  font-weight: 600;
+}
+
+.kv-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.kv-table td {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #edf1f7;
+  vertical-align: top;
+}
+
+.kv-table td:first-child {
+  width: 220px;
+  font-weight: 700;
+}

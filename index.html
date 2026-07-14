@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IP, ASN & Prefix Lookup</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>What Is My IP + Network Lookup</h1>
+      <p class="subtitle">
+        Find your public IP and search details for IP, ASN, prefix, or subnet.
+      </p>
+
+      <section class="card">
+        <h2>What is my IP?</h2>
+        <button id="myIpBtn" type="button">Find My IP</button>
+        <div id="myIpResult" class="result" aria-live="polite"></div>
+      </section>
+
+      <section class="card">
+        <h2>Search IP / ASN / Prefix / Subnet</h2>
+        <form id="searchForm">
+          <label for="resourceInput"
+            >Enter value (examples: 8.8.8.8, AS15169, 1.1.1.0/24)</label
+          >
+          <input
+            id="resourceInput"
+            name="resource"
+            type="text"
+            placeholder="IP, ASN, or prefix/subnet"
+            required
+          />
+          <button type="submit">Search</button>
+        </form>
+        <div id="searchResult" class="result" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
